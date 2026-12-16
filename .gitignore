@@ -11,5 +11,8 @@ pnpm-debug.log*
 
 auto-imports.d.ts
 components.d.ts
+<<<<<<< HEAD
 
 dist
+=======
+>>>>>>> dad016e2cc207bf2c1b828b30b83f1a7d13469fb
